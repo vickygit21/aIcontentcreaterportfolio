@@ -1,0 +1,145 @@
+.services-section {
+  background-color: #020617;
+  color: white;
+  padding: 100px 80px;
+}
+
+.services-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 55px;
+}
+
+.services-heading h2 {
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+.services-heading h2 span {
+  color: #38bdf8;
+}
+
+.services-subtitle {
+  color: #94a3b8;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.services-grid {
+  max-width: 1150px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background-color: #0f172a;
+  border: 1px solid #1e3a5f;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: #38bdf8;
+  box-shadow: 0 12px 30px rgba(56, 189, 248, 0.12);
+}
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+  background-color: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 25px;
+  margin-bottom: 22px;
+}
+
+.service-card h3 {
+  font-size: 21px;
+  margin-bottom: 13px;
+}
+
+.service-description {
+  color: #94a3b8;
+  line-height: 1.7;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.service-features {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.service-features li {
+  color: #cbd5e1;
+  font-size: 14px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.service-features li::before {
+  content: "✓";
+  color: #38bdf8;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.service-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.service-link:hover {
+  gap: 14px;
+  color: white;
+}
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+  .services-section {
+    padding: 80px 40px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .services-section {
+    padding: 70px 25px;
+  }
+
+  .services-heading h2 {
+    font-size: 32px;
+  }
+
+  .services-subtitle {
+    font-size: 16px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
